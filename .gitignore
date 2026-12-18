@@ -1,0 +1,32 @@
+# Laravel / PHP
+/vendor/
+/node_modules/
+.env
+.env.*
+!.env.example
+
+# Laravel generated files
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+/storage/*.key
+/storage/app/private/**
+/storage/app/public/**
+/storage/framework/cache/**
+/storage/framework/sessions/**
+/storage/framework/testing/**
+/storage/framework/views/**
+/storage/logs/**
+
+# IDE / OS
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+/public/build/
+/public/hot
+
+# Test and tool artifacts
+.phpunit.result.cache
+coverage/
